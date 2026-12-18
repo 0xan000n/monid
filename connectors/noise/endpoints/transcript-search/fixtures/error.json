@@ -1,0 +1,21 @@
+{
+    "name": "error",
+    "description": "Recorded live 2026-12-18 with deno task record (GET /v1/transcripts/search?q=%20%20, two spaces): HTTP 400 transcripts.query_short in Noise's error envelope, body unchanged.",
+    "calls": [
+        {
+            "req": {
+                "method": "GET",
+                "url": "https://api.bringnoise.com/v1/transcripts/search?q=++"
+            },
+            "res": {
+                "status": 400,
+                "body": {
+                    "success": false,
+                    "data": null,
+                    "message": "Type a word or two to search for.",
+                    "error": "transcripts.query_short"
+                }
+            }
+        }
+    ]
+}
